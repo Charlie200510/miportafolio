@@ -5,7 +5,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.07,
+    "precio_actual": 0.04,
     "recomendada": false
   },
   "AAPL": {
@@ -14,7 +14,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 356.27,
+    "precio_actual": 345.87,
     "recomendada": true
   },
   "AAVE-USD": {
@@ -23,7 +23,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 100.51,
+    "precio_actual": 76.36,
     "recomendada": false
   },
   "ABBV": {
@@ -32,7 +32,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 295.03,
+    "precio_actual": 289.55,
     "recomendada": true
   },
   "AC.MX": {
@@ -41,7 +41,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 243.02,
+    "precio_actual": 249.93,
     "recomendada": true
   },
   "ACWI": {
@@ -50,7 +50,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 156.1,
+    "precio_actual": 151.38,
     "recomendada": true
   },
   "ADA-USD": {
@@ -59,7 +59,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.15,
+    "precio_actual": 0.12,
     "recomendada": true
   },
   "ADBE": {
@@ -68,7 +68,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 243.08,
+    "precio_actual": 218.6,
     "recomendada": true
   },
   "ADI": {
@@ -77,7 +77,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 397.97,
+    "precio_actual": 350.09,
     "recomendada": false
   },
   "ADP": {
@@ -86,7 +86,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 309.93,
+    "precio_actual": 320.06,
     "recomendada": false
   },
   "AEVO-USD": {
@@ -95,7 +95,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.02,
+    "precio_actual": 0.01,
     "recomendada": false
   },
   "AGG": {
@@ -104,7 +104,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 95.09,
+    "precio_actual": 95.58,
     "recomendada": true
   },
   "AGIX-USD": {
@@ -122,7 +122,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 306.48,
+    "precio_actual": 314.64,
     "recomendada": false
   },
   "AIT": {
@@ -131,7 +131,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 297.6,
+    "precio_actual": 302.47,
     "recomendada": false
   },
   "AIZ": {
@@ -140,7 +140,16 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 322.11,
+    "precio_actual": 315.97,
+    "recomendada": false
+  },
+  "AJG": {
+    "nombre": "AJG",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 290.77,
     "recomendada": false
   },
   "AKT-USD": {
@@ -149,7 +158,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.47,
+    "precio_actual": 0.38,
     "recomendada": false
   },
   "ALGO-USD": {
@@ -158,7 +167,16 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.08,
+    "precio_actual": 0.13,
+    "recomendada": false
+  },
+  "ALL": {
+    "nombre": "ALL",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 267.39,
     "recomendada": false
   },
   "ALPACA-USD": {
@@ -176,7 +194,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 13.0,
+    "precio_actual": 14.27,
     "recomendada": false
   },
   "ALPHA-USD": {
@@ -194,7 +212,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 57.21,
+    "precio_actual": 61.03,
     "recomendada": true
   },
   "AMAT": {
@@ -203,7 +221,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 370.5,
+    "precio_actual": 321.6,
     "recomendada": false
   },
   "AMD": {
@@ -212,7 +230,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 534.06,
+    "precio_actual": 451.14,
     "recomendada": true
   },
   "AMG": {
@@ -221,7 +239,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 394.79,
+    "precio_actual": 402.77,
     "recomendada": false
   },
   "AMGN": {
@@ -230,7 +248,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 465.67,
+    "precio_actual": 485.35,
     "recomendada": false
   },
   "AMP": {
@@ -239,7 +257,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 519.43,
+    "precio_actual": 497.53,
     "recomendada": false
   },
   "AMXB.MX": {
@@ -248,7 +266,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 23.55,
+    "precio_actual": 24.19,
     "recomendada": true
   },
   "AMZN": {
@@ -257,7 +275,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 266.66,
+    "precio_actual": 254.52,
     "recomendada": true
   },
   "ANKR-USD": {
@@ -275,7 +293,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.07,
+    "precio_actual": 0.05,
     "recomendada": false
   },
   "AON": {
@@ -284,7 +302,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 338.31,
+    "precio_actual": 333.37,
     "recomendada": false
   },
   "APD": {
@@ -293,7 +311,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 316.53,
+    "precio_actual": 318.48,
     "recomendada": false
   },
   "APE18876-USD": {
@@ -302,7 +320,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.08,
+    "precio_actual": 0.03,
     "recomendada": false
   },
   "API3-USD": {
@@ -311,7 +329,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.19,
+    "precio_actual": 0.14,
     "recomendada": false
   },
   "APP": {
@@ -320,7 +338,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 409.1,
+    "precio_actual": 387.49,
     "recomendada": false
   },
   "APT21794-USD": {
@@ -329,7 +347,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.45,
+    "precio_actual": 0.32,
     "recomendada": false
   },
   "ARA.MX": {
@@ -347,7 +365,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.13,
+    "precio_actual": 0.1,
     "recomendada": false
   },
   "ARGX": {
@@ -356,7 +374,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 960.04,
+    "precio_actual": 1187.72,
     "recomendada": false
   },
   "ARKB": {
@@ -365,7 +383,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 22.79,
+    "precio_actual": 16.15,
     "recomendada": true
   },
   "ARKF": {
@@ -374,7 +392,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 41.51,
+    "precio_actual": 38.54,
     "recomendada": true
   },
   "ARKG": {
@@ -383,7 +401,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 43.2,
+    "precio_actual": 45.36,
     "recomendada": true
   },
   "ARKK": {
@@ -392,7 +410,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 74.99,
+    "precio_actual": 71.99,
     "recomendada": true
   },
   "ARKQ": {
@@ -401,7 +419,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 107.9,
+    "precio_actual": 102.77,
     "recomendada": true
   },
   "ARKW": {
@@ -410,7 +428,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 142.55,
+    "precio_actual": 136.44,
     "recomendada": true
   },
   "ARKX": {
@@ -419,7 +437,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 29.22,
+    "precio_actual": 27.75,
     "recomendada": true
   },
   "ASHR": {
@@ -437,7 +455,25 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 1495.16,
+    "precio_actual": 1323.35,
+    "recomendada": false
+  },
+  "ASND": {
+    "nombre": "ASND",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 281.35,
+    "recomendada": false
+  },
+  "ASR": {
+    "nombre": "ASR",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 267.51,
     "recomendada": false
   },
   "ASURB.MX": {
@@ -446,7 +482,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 498.31,
+    "precio_actual": 529.53,
     "recomendada": true
   },
   "ATOM-USD": {
@@ -455,7 +491,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 1.26,
+    "precio_actual": 0.99,
     "recomendada": false
   },
   "AUDIO-USD": {
@@ -473,7 +509,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 7.09,
+    "precio_actual": 5.35,
     "recomendada": true
   },
   "AVGO": {
@@ -482,7 +518,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 347.01,
+    "precio_actual": 317.18,
     "recomendada": true
   },
   "AXON": {
@@ -491,7 +527,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 315.43,
+    "precio_actual": 367.14,
     "recomendada": false
   },
   "AXP": {
@@ -500,7 +536,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 320.6,
+    "precio_actual": 309.04,
     "recomendada": false
   },
   "AXS-USD": {
@@ -509,7 +545,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.67,
+    "precio_actual": 0.48,
     "recomendada": false
   },
   "AYI": {
@@ -518,7 +554,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 330.53,
+    "precio_actual": 330.84,
     "recomendada": false
   },
   "AZO": {
@@ -527,7 +563,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 3259.7,
+    "precio_actual": 3145.99,
     "recomendada": false
   },
   "BA": {
@@ -536,7 +572,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 171.5,
+    "precio_actual": 169.49,
     "recomendada": false
   },
   "BAC": {
@@ -545,7 +581,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 51.02,
+    "precio_actual": 46.8,
     "recomendada": true
   },
   "BADGER-USD": {
@@ -554,7 +590,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.24,
+    "precio_actual": 0.16,
     "recomendada": false
   },
   "BAKE-USD": {
@@ -581,7 +617,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.15,
+    "precio_actual": 0.12,
     "recomendada": false
   },
   "BAP": {
@@ -590,7 +626,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 368.82,
+    "precio_actual": 352.44,
     "recomendada": false
   },
   "BAT-USD": {
@@ -599,7 +635,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.09,
+    "precio_actual": 0.06,
     "recomendada": false
   },
   "BBAJIOO.MX": {
@@ -608,7 +644,16 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 55.52,
+    "precio_actual": 55.48,
+    "recomendada": false
+  },
+  "BBH": {
+    "nombre": "BBH",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 269.81,
     "recomendada": false
   },
   "BCH-USD": {
@@ -617,7 +662,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 200.91,
+    "precio_actual": 157.45,
     "recomendada": false
   },
   "BEL-USD": {
@@ -626,7 +671,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.08,
+    "precio_actual": 0.07,
     "recomendada": false
   },
   "BH": {
@@ -635,7 +680,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 362.27,
+    "precio_actual": 408.34,
     "recomendada": false
   },
   "BICO-USD": {
@@ -647,13 +692,22 @@
     "precio_actual": 0.01,
     "recomendada": false
   },
+  "BIIB": {
+    "nombre": "BIIB",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 301.54,
+    "recomendada": false
+  },
   "BIMBOA.MX": {
     "nombre": "BIMBOA.MX",
     "sector": "Desconocido",
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 70.17,
+    "precio_actual": 75.0,
     "recomendada": true
   },
   "BIO": {
@@ -662,7 +716,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 366.36,
+    "precio_actual": 370.09,
     "recomendada": false
   },
   "BITO": {
@@ -671,7 +725,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 9.15,
+    "precio_actual": 12.92,
     "recomendada": true
   },
   "BLK": {
@@ -680,7 +734,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 1222.91,
+    "precio_actual": 1144.7,
     "recomendada": false
   },
   "BLUR-USD": {
@@ -689,7 +743,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.01,
+    "precio_actual": 0.0,
     "recomendada": false
   },
   "BNB-USD": {
@@ -698,7 +752,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 581.38,
+    "precio_actual": 424.37,
     "recomendada": true
   },
   "BND": {
@@ -707,7 +761,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 70.56,
+    "precio_actual": 70.91,
     "recomendada": true
   },
   "BNT-USD": {
@@ -716,7 +770,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.22,
+    "precio_actual": 0.17,
     "recomendada": false
   },
   "BNX-USD": {
@@ -725,7 +779,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 24.41,
+    "precio_actual": 22.8,
     "recomendada": false
   },
   "BOLSAA.MX": {
@@ -734,7 +788,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 38.62,
+    "precio_actual": 38.51,
     "recomendada": false
   },
   "BOME-USD": {
@@ -761,7 +815,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 31.23,
+    "precio_actual": 30.39,
     "recomendada": true
   },
   "BRK-B": {
@@ -770,7 +824,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 592.94,
+    "precio_actual": 581.95,
     "recomendada": true
   },
   "BRKRP": {
@@ -779,7 +833,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 446.66,
+    "precio_actual": 442.94,
     "recomendada": false
   },
   "BSV": {
@@ -788,7 +842,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 76.38,
+    "precio_actual": 76.52,
     "recomendada": true
   },
   "BTC-USD": {
@@ -797,7 +851,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 64128.05,
+    "precio_actual": 43018.34,
     "recomendada": true
   },
   "BTT-USD": {
@@ -824,7 +878,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 618.68,
+    "precio_actual": 826.0,
     "recomendada": false
   },
   "CACC": {
@@ -833,7 +887,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 504.63,
+    "precio_actual": 485.3,
     "recomendada": false
   },
   "CACI": {
@@ -842,7 +896,16 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 642.22,
+    "precio_actual": 713.57,
+    "recomendada": false
+  },
+  "CAH": {
+    "nombre": "CAH",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 270.11,
     "recomendada": false
   },
   "CASY": {
@@ -851,7 +914,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 712.08,
+    "precio_actual": 722.52,
     "recomendada": false
   },
   "CAT": {
@@ -860,7 +923,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 600.2,
+    "precio_actual": 586.44,
     "recomendada": false
   },
   "CB": {
@@ -869,7 +932,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 375.74,
+    "precio_actual": 377.29,
     "recomendada": false
   },
   "CBOE": {
@@ -878,7 +941,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 375.42,
+    "precio_actual": 371.25,
     "recomendada": false
   },
   "CDNS": {
@@ -887,7 +950,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 323.01,
+    "precio_actual": 292.62,
     "recomendada": false
   },
   "CELO-USD": {
@@ -896,7 +959,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.06,
+    "precio_actual": 0.04,
     "recomendada": false
   },
   "CEMEXCPO.MX": {
@@ -905,7 +968,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 19.63,
+    "precio_actual": 20.57,
     "recomendada": true
   },
   "CHDRAUIB.MX": {
@@ -914,7 +977,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 110.56,
+    "precio_actual": 119.48,
     "recomendada": false
   },
   "CHE": {
@@ -923,7 +986,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 548.2,
+    "precio_actual": 556.22,
     "recomendada": false
   },
   "CHESS-USD": {
@@ -932,7 +995,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.04,
+    "precio_actual": 0.03,
     "recomendada": false
   },
   "CHZ-USD": {
@@ -950,7 +1013,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 297.0,
+    "precio_actual": 273.82,
     "recomendada": false
   },
   "CIBR": {
@@ -959,8 +1022,17 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 95.04,
+    "precio_actual": 111.47,
     "recomendada": true
+  },
+  "CIEN": {
+    "nombre": "CIEN",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 278.01,
+    "recomendada": false
   },
   "CKB-USD": {
     "nombre": "CKB",
@@ -977,7 +1049,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 293.81,
+    "precio_actual": 294.66,
     "recomendada": false
   },
   "CLV-USD": {
@@ -995,7 +1067,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 317.97,
+    "precio_actual": 319.43,
     "recomendada": false
   },
   "CMI": {
@@ -1004,7 +1076,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 452.18,
+    "precio_actual": 444.05,
     "recomendada": false
   },
   "COR": {
@@ -1013,7 +1085,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 359.03,
+    "precio_actual": 358.81,
     "recomendada": false
   },
   "COST": {
@@ -1022,7 +1094,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 1106.21,
+    "precio_actual": 1105.04,
     "recomendada": true
   },
   "CPAY": {
@@ -1031,7 +1103,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 462.22,
+    "precio_actual": 465.63,
     "recomendada": false
   },
   "CRL": {
@@ -1040,7 +1112,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 337.97,
+    "precio_actual": 363.49,
     "recomendada": false
   },
   "CRM": {
@@ -1049,7 +1121,16 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 217.84,
+    "precio_actual": 180.23,
+    "recomendada": false
+  },
+  "CRS": {
+    "nombre": "CRS",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 305.38,
     "recomendada": false
   },
   "CRV-USD": {
@@ -1058,7 +1139,16 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.2,
+    "precio_actual": 0.13,
+    "recomendada": false
+  },
+  "CRWD": {
+    "nombre": "CRWD",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 267.31,
     "recomendada": false
   },
   "CSCO": {
@@ -1067,7 +1157,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 95.64,
+    "precio_actual": 109.46,
     "recomendada": true
   },
   "CSL": {
@@ -1076,7 +1166,16 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 396.13,
+    "precio_actual": 420.86,
+    "recomendada": false
+  },
+  "CSW": {
+    "nombre": "CSW",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 302.53,
     "recomendada": false
   },
   "CTSI-USD": {
@@ -1094,7 +1193,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 13.31,
+    "precio_actual": 13.78,
     "recomendada": false
   },
   "CVCO": {
@@ -1103,7 +1202,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 644.27,
+    "precio_actual": 698.99,
     "recomendada": false
   },
   "CVX": {
@@ -1112,7 +1211,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 219.89,
+    "precio_actual": 212.31,
     "recomendada": true
   },
   "CW": {
@@ -1121,7 +1220,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 472.06,
+    "precio_actual": 471.38,
     "recomendada": false
   },
   "CYDSASAA.MX": {
@@ -1130,7 +1229,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 27.8,
+    "precio_actual": 28.9,
     "recomendada": false
   },
   "DAI-USD": {
@@ -1148,7 +1247,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 29.64,
+    "precio_actual": 29.15,
     "recomendada": false
   },
   "DASH-USD": {
@@ -1157,7 +1256,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 35.72,
+    "precio_actual": 27.5,
     "recomendada": false
   },
   "DBC": {
@@ -1166,7 +1265,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 30.79,
+    "precio_actual": 29.76,
     "recomendada": true
   },
   "DDS": {
@@ -1175,7 +1274,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 622.64,
+    "precio_actual": 576.36,
     "recomendada": false
   },
   "DE": {
@@ -1184,7 +1283,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 673.54,
+    "precio_actual": 670.16,
     "recomendada": false
   },
   "DELL": {
@@ -1193,7 +1292,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 344.53,
+    "precio_actual": 355.17,
     "recomendada": false
   },
   "DEXE-USD": {
@@ -1202,7 +1301,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 1.08,
+    "precio_actual": 0.84,
     "recomendada": false
   },
   "DGB-USD": {
@@ -1214,13 +1313,22 @@
     "precio_actual": 0.0,
     "recomendada": false
   },
+  "DGX": {
+    "nombre": "DGX",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 270.37,
+    "recomendada": false
+  },
   "DIA": {
     "nombre": "DIA",
     "sector": "ETF / Índice",
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 523.15,
+    "precio_actual": 507.56,
     "recomendada": true
   },
   "DIS": {
@@ -1229,7 +1337,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 118.97,
+    "precio_actual": 130.03,
     "recomendada": false
   },
   "DJCO": {
@@ -1238,7 +1346,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 661.28,
+    "precio_actual": 513.56,
     "recomendada": false
   },
   "DODO-USD": {
@@ -1256,7 +1364,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.06,
+    "precio_actual": 0.04,
     "recomendada": true
   },
   "DOT-USD": {
@@ -1265,7 +1373,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.71,
+    "precio_actual": 0.51,
     "recomendada": false
   },
   "DPZ": {
@@ -1274,7 +1382,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 341.72,
+    "precio_actual": 357.7,
     "recomendada": false
   },
   "DYDX-USD": {
@@ -1283,7 +1391,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.08,
+    "precio_actual": 0.05,
     "recomendada": false
   },
   "ECL": {
@@ -1292,7 +1400,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 309.27,
+    "precio_actual": 313.33,
     "recomendada": false
   },
   "EEM": {
@@ -1301,7 +1409,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 60.92,
+    "precio_actual": 59.13,
     "recomendada": true
   },
   "EFA": {
@@ -1310,7 +1418,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 104.17,
+    "precio_actual": 101.56,
     "recomendada": true
   },
   "EG": {
@@ -1319,7 +1427,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 427.19,
+    "precio_actual": 416.28,
     "recomendada": false
   },
   "EGLD-USD": {
@@ -1328,7 +1436,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 2.55,
+    "precio_actual": 1.75,
     "recomendada": false
   },
   "ELV": {
@@ -1337,7 +1445,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 429.69,
+    "precio_actual": 388.96,
     "recomendada": false
   },
   "EME": {
@@ -1346,7 +1454,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 659.36,
+    "precio_actual": 669.82,
     "recomendada": false
   },
   "ENJ-USD": {
@@ -1355,7 +1463,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.02,
+    "precio_actual": 0.01,
     "recomendada": false
   },
   "ENS-USD": {
@@ -1364,7 +1472,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 3.8,
+    "precio_actual": 2.7,
     "recomendada": false
   },
   "EOS-USD": {
@@ -1373,7 +1481,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.06,
+    "precio_actual": 0.05,
     "recomendada": false
   },
   "EQIX": {
@@ -1382,7 +1490,16 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 1053.79,
+    "precio_actual": 1014.52,
+    "recomendada": false
+  },
+  "ERIE": {
+    "nombre": "ERIE",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 277.7,
     "recomendada": false
   },
   "ESLT": {
@@ -1391,7 +1508,16 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 706.62,
+    "precio_actual": 733.77,
+    "recomendada": false
+  },
+  "ESS": {
+    "nombre": "ESS",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 276.45,
     "recomendada": false
   },
   "ETC-USD": {
@@ -1400,7 +1526,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 5.8,
+    "precio_actual": 4.31,
     "recomendada": false
   },
   "ETH-USD": {
@@ -1409,7 +1535,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 1769.12,
+    "precio_actual": 1327.89,
     "recomendada": true
   },
   "ETHFI-USD": {
@@ -1418,7 +1544,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.5,
+    "precio_actual": 0.37,
     "recomendada": false
   },
   "ETN": {
@@ -1427,7 +1553,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 352.97,
+    "precio_actual": 342.78,
     "recomendada": false
   },
   "EVR": {
@@ -1436,7 +1562,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 296.35,
+    "precio_actual": 297.68,
     "recomendada": false
   },
   "EWG": {
@@ -1445,7 +1571,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 42.9,
+    "precio_actual": 40.54,
     "recomendada": true
   },
   "EWI": {
@@ -1454,7 +1580,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 58.31,
+    "precio_actual": 55.41,
     "recomendada": true
   },
   "EWJ": {
@@ -1463,7 +1589,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 91.76,
+    "precio_actual": 90.76,
     "recomendada": true
   },
   "EWP": {
@@ -1472,7 +1598,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 59.81,
+    "precio_actual": 56.94,
     "recomendada": true
   },
   "EWQ": {
@@ -1481,7 +1607,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 43.88,
+    "precio_actual": 42.99,
     "recomendada": true
   },
   "EWT": {
@@ -1490,7 +1616,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 97.38,
+    "precio_actual": 89.84,
     "recomendada": true
   },
   "EWU": {
@@ -1499,7 +1625,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 47.97,
+    "precio_actual": 47.65,
     "recomendada": true
   },
   "EWY": {
@@ -1508,7 +1634,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 142.78,
+    "precio_actual": 148.08,
     "recomendada": true
   },
   "EWZ": {
@@ -1517,8 +1643,17 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 32.22,
+    "precio_actual": 31.15,
     "recomendada": true
+  },
+  "EXPE": {
+    "nombre": "EXPE",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 258.23,
+    "recomendada": false
   },
   "FARM-USD": {
     "nombre": "FARM",
@@ -1526,7 +1661,16 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 5.01,
+    "precio_actual": 4.4,
+    "recomendada": false
+  },
+  "FBT": {
+    "nombre": "FBT",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 288.12,
     "recomendada": false
   },
   "FBTC": {
@@ -1535,7 +1679,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 59.86,
+    "precio_actual": 42.34,
     "recomendada": true
   },
   "FCFE18.MX": {
@@ -1544,7 +1688,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 23.86,
+    "precio_actual": 24.35,
     "recomendada": false
   },
   "FCNCA": {
@@ -1553,7 +1697,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 2324.25,
+    "precio_actual": 2088.41,
     "recomendada": false
   },
   "FDN": {
@@ -1562,7 +1706,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 269.38,
+    "precio_actual": 264.58,
     "recomendada": true
   },
   "FDS": {
@@ -1571,7 +1715,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 332.69,
+    "precio_actual": 332.06,
     "recomendada": false
   },
   "FDX": {
@@ -1580,7 +1724,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 324.14,
+    "precio_actual": 324.28,
     "recomendada": false
   },
   "FEMSAUBD.MX": {
@@ -1589,8 +1733,17 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 243.76,
+    "precio_actual": 255.76,
     "recomendada": true
+  },
+  "FERG": {
+    "nombre": "FERG",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 258.83,
+    "recomendada": false
   },
   "FET-USD": {
     "nombre": "FET",
@@ -1598,7 +1751,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.13,
+    "precio_actual": 0.09,
     "recomendada": false
   },
   "FFIV": {
@@ -1607,7 +1760,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 309.14,
+    "precio_actual": 395.9,
     "recomendada": false
   },
   "FIBRAHD15.MX": {
@@ -1616,7 +1769,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 2.17,
+    "precio_actual": 2.21,
     "recomendada": false
   },
   "FIBRAMQ12.MX": {
@@ -1625,7 +1778,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 44.01,
+    "precio_actual": 44.02,
     "recomendada": false
   },
   "FIBRAPL14.MX": {
@@ -1634,7 +1787,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 82.68,
+    "precio_actual": 84.8,
     "recomendada": false
   },
   "FICO": {
@@ -1643,7 +1796,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 720.19,
+    "precio_actual": 653.46,
     "recomendada": false
   },
   "FIHO12.MX": {
@@ -1652,7 +1805,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 7.56,
+    "precio_actual": 7.47,
     "recomendada": false
   },
   "FIL-USD": {
@@ -1661,7 +1814,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.62,
+    "precio_actual": 0.4,
     "recomendada": false
   },
   "FIX": {
@@ -1670,7 +1823,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 1112.5,
+    "precio_actual": 1183.17,
     "recomendada": false
   },
   "FLOKI-USD": {
@@ -1688,7 +1841,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.02,
+    "precio_actual": 0.01,
     "recomendada": false
   },
   "FLR-USD": {
@@ -1706,7 +1859,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 16.09,
+    "precio_actual": 16.7,
     "recomendada": false
   },
   "FN": {
@@ -1715,7 +1868,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 327.98,
+    "precio_actual": 323.13,
     "recomendada": false
   },
   "FNOVA17.MX": {
@@ -1727,13 +1880,22 @@
     "precio_actual": 28.15,
     "recomendada": false
   },
+  "FNV": {
+    "nombre": "FNV",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 269.09,
+    "recomendada": false
+  },
   "FORTH-USD": {
     "nombre": "FORTH",
     "sector": "Criptomoneda",
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.17,
+    "precio_actual": 0.06,
     "recomendada": false
   },
   "FRAGUAB.MX": {
@@ -1742,7 +1904,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 419.4,
+    "precio_actual": 449.9,
     "recomendada": false
   },
   "FRONT-USD": {
@@ -1760,7 +1922,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 36.6,
+    "precio_actual": 37.02,
     "recomendada": false
   },
   "FXI": {
@@ -1769,7 +1931,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 33.48,
+    "precio_actual": 31.06,
     "recomendada": true
   },
   "GAPB.MX": {
@@ -1778,7 +1940,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 436.84,
+    "precio_actual": 456.06,
     "recomendada": true
   },
   "GBTC": {
@@ -1787,7 +1949,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 53.07,
+    "precio_actual": 37.52,
     "recomendada": true
   },
   "GCARSOA1.MX": {
@@ -1796,7 +1958,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 170.73,
+    "precio_actual": 197.39,
     "recomendada": false
   },
   "GCC.MX": {
@@ -1805,7 +1967,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 172.66,
+    "precio_actual": 170.0,
     "recomendada": false
   },
   "GD": {
@@ -1814,7 +1976,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 363.46,
+    "precio_actual": 377.11,
     "recomendada": false
   },
   "GDX": {
@@ -1823,7 +1985,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 81.64,
+    "precio_actual": 82.86,
     "recomendada": true
   },
   "GDXJ": {
@@ -1832,7 +1994,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 99.02,
+    "precio_actual": 99.52,
     "recomendada": true
   },
   "GE": {
@@ -1841,7 +2003,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 331.81,
+    "precio_actual": 336.82,
     "recomendada": false
   },
   "GENTERA.MX": {
@@ -1850,7 +2012,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 36.47,
+    "precio_actual": 36.22,
     "recomendada": false
   },
   "GEV": {
@@ -1859,7 +2021,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 803.13,
+    "precio_actual": 785.17,
     "recomendada": false
   },
   "GFINBURO.MX": {
@@ -1868,7 +2030,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 45.08,
+    "precio_actual": 46.33,
     "recomendada": false
   },
   "GFNORTEO.MX": {
@@ -1877,7 +2039,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 205.44,
+    "precio_actual": 200.4,
     "recomendada": true
   },
   "GHC": {
@@ -1886,7 +2048,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 1244.05,
+    "precio_actual": 1277.53,
     "recomendada": false
   },
   "GHST-USD": {
@@ -1904,7 +2066,16 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 12.78,
+    "precio_actual": 13.7,
+    "recomendada": false
+  },
+  "GKOS": {
+    "nombre": "GKOS",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 266.37,
     "recomendada": false
   },
   "GLD": {
@@ -1913,7 +2084,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 355.45,
+    "precio_actual": 346.91,
     "recomendada": true
   },
   "GLM-USD": {
@@ -1922,7 +2093,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.09,
+    "precio_actual": 0.07,
     "recomendada": false
   },
   "GMD.MX": {
@@ -1931,7 +2102,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 5.48,
+    "precio_actual": 5.26,
     "recomendada": false
   },
   "GMEXICOB.MX": {
@@ -1940,7 +2111,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 219.64,
+    "precio_actual": 200.39,
     "recomendada": true
   },
   "GMT18069-USD": {
@@ -1949,7 +2120,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.01,
+    "precio_actual": 0.0,
     "recomendada": false
   },
   "GOOG": {
@@ -1958,7 +2129,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 292.52,
+    "precio_actual": 281.75,
     "recomendada": false
   },
   "GOOGL": {
@@ -1967,7 +2138,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 295.77,
+    "precio_actual": 285.39,
     "recomendada": true
   },
   "GPROFUT.MX": {
@@ -1979,13 +2150,22 @@
     "precio_actual": 122.0,
     "recomendada": false
   },
+  "GRMN": {
+    "nombre": "GRMN",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 290.02,
+    "recomendada": false
+  },
   "GRT6719-USD": {
     "nombre": "GRT6719",
     "sector": "Criptomoneda",
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.02,
+    "precio_actual": 0.01,
     "recomendada": false
   },
   "GRUMAB.MX": {
@@ -1994,7 +2174,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 271.9,
+    "precio_actual": 304.49,
     "recomendada": true
   },
   "GS": {
@@ -2003,7 +2183,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 916.56,
+    "precio_actual": 819.5,
     "recomendada": false
   },
   "GWW": {
@@ -2012,7 +2192,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 1489.3,
+    "precio_actual": 1480.64,
     "recomendada": false
   },
   "HACK": {
@@ -2021,7 +2201,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 115.82,
+    "precio_actual": 143.26,
     "recomendada": true
   },
   "HBAR-USD": {
@@ -2030,7 +2210,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.06,
+    "precio_actual": 0.05,
     "recomendada": false
   },
   "HCA": {
@@ -2039,7 +2219,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 499.05,
+    "precio_actual": 470.63,
     "recomendada": false
   },
   "HCITY.MX": {
@@ -2048,7 +2228,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 5.89,
+    "precio_actual": 6.0,
     "recomendada": false
   },
   "HD": {
@@ -2057,17 +2237,8 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 348.69,
+    "precio_actual": 356.79,
     "recomendada": true
-  },
-  "HEI": {
-    "nombre": "HEI",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 340.18,
-    "recomendada": false
   },
   "HERDEZ.MX": {
     "nombre": "HERDEZ.MX",
@@ -2075,7 +2246,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 52.14,
+    "precio_actual": 53.16,
     "recomendada": false
   },
   "HIFS": {
@@ -2084,7 +2255,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 301.45,
+    "precio_actual": 276.26,
     "recomendada": false
   },
   "HII": {
@@ -2093,16 +2264,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 306.24,
-    "recomendada": false
-  },
-  "HLT": {
-    "nombre": "HLT",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 373.09,
+    "precio_actual": 315.12,
     "recomendada": false
   },
   "HNT-USD": {
@@ -2111,7 +2273,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.22,
+    "precio_actual": 0.18,
     "recomendada": false
   },
   "HUBB": {
@@ -2120,7 +2282,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 436.98,
+    "precio_actual": 442.85,
     "recomendada": false
   },
   "HUM": {
@@ -2129,7 +2291,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 450.0,
+    "precio_actual": 429.61,
     "recomendada": false
   },
   "HYG": {
@@ -2138,7 +2300,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 76.94,
+    "precio_actual": 76.35,
     "recomendada": true
   },
   "HYPE32196-USD": {
@@ -2147,7 +2309,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 64.41,
+    "precio_actual": 58.78,
     "recomendada": false
   },
   "IBIT": {
@@ -2156,44 +2318,8 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 38.94,
+    "precio_actual": 27.55,
     "recomendada": true
-  },
-  "IBM": {
-    "nombre": "IBM",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 247.13,
-    "recomendada": false
-  },
-  "ICHB.MX": {
-    "nombre": "ICHB.MX",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "Mexico",
-    "moneda": "MXN",
-    "precio_actual": 169.99,
-    "recomendada": false
-  },
-  "ICLN": {
-    "nombre": "ICLN",
-    "sector": "ETF / Índice",
-    "industria": "ETF / Índice",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 15.81,
-    "recomendada": true
-  },
-  "ICP-USD": {
-    "nombre": "Internet Computer",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 2.16,
-    "recomendada": false
   },
   "ICX-USD": {
     "nombre": "ICX",
@@ -2204,41 +2330,14 @@
     "precio_actual": 0.11,
     "recomendada": false
   },
-  "IDEALB-1.MX": {
-    "nombre": "IDEALB-1.MX",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "Mexico",
-    "moneda": "MXN",
-    "precio_actual": 43.0,
-    "recomendada": false
-  },
   "IDXX": {
     "nombre": "IDXX",
     "sector": "Desconocido",
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 704.23,
+    "precio_actual": 721.02,
     "recomendada": false
-  },
-  "IEF": {
-    "nombre": "IEF",
-    "sector": "ETF / Índice",
-    "industria": "ETF / Índice",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 90.04,
-    "recomendada": true
-  },
-  "IEFA": {
-    "nombre": "IEFA",
-    "sector": "ETF / Índice",
-    "industria": "ETF / Índice",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 96.89,
-    "recomendada": true
   },
   "IEMG": {
     "nombre": "IEMG",
@@ -2246,16 +2345,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 74.15,
-    "recomendada": true
-  },
-  "IJH": {
-    "nombre": "IJH",
-    "sector": "ETF / Índice",
-    "industria": "ETF / Índice",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 73.76,
+    "precio_actual": 72.0,
     "recomendada": true
   },
   "IJR": {
@@ -2264,7 +2354,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 140.62,
+    "precio_actual": 138.61,
     "recomendada": true
   },
   "IMX10603-USD": {
@@ -2273,7 +2363,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.1,
+    "precio_actual": 0.07,
     "recomendada": false
   },
   "INDA": {
@@ -2282,7 +2372,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 51.45,
+    "precio_actual": 52.59,
     "recomendada": true
   },
   "INJ-USD": {
@@ -2291,7 +2381,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 6.79,
+    "precio_actual": 4.87,
     "recomendada": false
   },
   "INTC": {
@@ -2300,7 +2390,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 59.66,
+    "precio_actual": 58.51,
     "recomendada": false
   },
   "INTU": {
@@ -2309,7 +2399,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 341.7,
+    "precio_actual": 276.65,
     "recomendada": false
   },
   "INVEXA.MX": {
@@ -2318,7 +2408,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 104.55,
+    "precio_actual": 105.38,
     "recomendada": false
   },
   "IOTX-USD": {
@@ -2330,13 +2420,22 @@
     "precio_actual": 0.0,
     "recomendada": false
   },
+  "IQV": {
+    "nombre": "IQV",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 265.18,
+    "recomendada": false
+  },
   "ISRG": {
     "nombre": "ISRG",
     "sector": "Desconocido",
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 443.59,
+    "precio_actual": 421.63,
     "recomendada": false
   },
   "ITOT": {
@@ -2345,8 +2444,17 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 164.53,
+    "precio_actual": 159.53,
     "recomendada": true
+  },
+  "ITW": {
+    "nombre": "ITW",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 288.23,
+    "recomendada": false
   },
   "IVV": {
     "nombre": "IVV",
@@ -2354,7 +2462,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 757.65,
+    "precio_actual": 731.42,
     "recomendada": true
   },
   "IWB": {
@@ -2363,7 +2471,16 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 412.69,
+    "precio_actual": 399.66,
+    "recomendada": false
+  },
+  "IWD": {
+    "nombre": "IWD",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 257.27,
     "recomendada": false
   },
   "IWM": {
@@ -2372,7 +2489,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 277.54,
+    "precio_actual": 275.8,
     "recomendada": true
   },
   "IWO": {
@@ -2381,7 +2498,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 350.37,
+    "precio_actual": 354.4,
     "recomendada": false
   },
   "IWV": {
@@ -2390,7 +2507,16 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 428.19,
+    "precio_actual": 415.09,
+    "recomendada": false
+  },
+  "IWY": {
+    "nombre": "IWY",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 258.95,
     "recomendada": false
   },
   "JASMY-USD": {
@@ -2402,67 +2528,13 @@
     "precio_actual": 0.0,
     "recomendada": false
   },
-  "JLL": {
-    "nombre": "JLL",
+  "JAZZ": {
+    "nombre": "JAZZ",
     "sector": "Desconocido",
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 366.83,
-    "recomendada": false
-  },
-  "JNJ": {
-    "nombre": "JNJ",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 285.75,
-    "recomendada": true
-  },
-  "JNK": {
-    "nombre": "JNK",
-    "sector": "ETF / Índice",
-    "industria": "ETF / Índice",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 92.32,
-    "recomendada": true
-  },
-  "JOE-USD": {
-    "nombre": "JOE",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 0.02,
-    "recomendada": false
-  },
-  "JPM": {
-    "nombre": "JPM",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 346.19,
-    "recomendada": true
-  },
-  "JST-USD": {
-    "nombre": "JST",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 0.14,
-    "recomendada": false
-  },
-  "JTO-USD": {
-    "nombre": "JTO",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 0.27,
+    "precio_actual": 258.46,
     "recomendada": false
   },
   "KAI": {
@@ -2471,7 +2543,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 294.21,
+    "precio_actual": 287.51,
     "recomendada": false
   },
   "KAVA-USD": {
@@ -2480,7 +2552,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.03,
+    "precio_actual": 0.02,
     "recomendada": false
   },
   "KEEP-USD": {
@@ -2489,7 +2561,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.02,
+    "precio_actual": 0.01,
     "recomendada": false
   },
   "KEYS": {
@@ -2498,7 +2570,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 297.68,
+    "precio_actual": 291.74,
     "recomendada": false
   },
   "KIMBERA.MX": {
@@ -2507,7 +2579,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 38.76,
+    "precio_actual": 38.13,
     "recomendada": false
   },
   "KNSL": {
@@ -2516,7 +2588,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 395.89,
+    "precio_actual": 411.32,
     "recomendada": false
   },
   "KO": {
@@ -2525,7 +2597,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 99.25,
+    "precio_actual": 95.72,
     "recomendada": true
   },
   "KOFUBL.MX": {
@@ -2534,7 +2606,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 222.74,
+    "precio_actual": 231.02,
     "recomendada": true
   },
   "KRYS": {
@@ -2543,7 +2615,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 305.23,
+    "precio_actual": 362.18,
     "recomendada": false
   },
   "KSM-USD": {
@@ -2552,7 +2624,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 2.68,
+    "precio_actual": 1.93,
     "recomendada": false
   },
   "LABB.MX": {
@@ -2561,7 +2633,16 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 15.28,
+    "precio_actual": 14.3,
+    "recomendada": false
+  },
+  "LABU": {
+    "nombre": "LABU",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 271.86,
     "recomendada": false
   },
   "LAD": {
@@ -2570,7 +2651,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 296.52,
+    "precio_actual": 289.23,
     "recomendada": false
   },
   "LAMOSA.MX": {
@@ -2579,7 +2660,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 86.0,
+    "precio_actual": 84.0,
     "recomendada": false
   },
   "LDO-USD": {
@@ -2588,7 +2669,16 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.27,
+    "precio_actual": 0.18,
+    "recomendada": false
+  },
+  "LECO": {
+    "nombre": "LECO",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 272.02,
     "recomendada": false
   },
   "LEO-USD": {
@@ -2597,7 +2687,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 9.13,
+    "precio_actual": 8.86,
     "recomendada": false
   },
   "LFUS": {
@@ -2606,7 +2696,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 387.64,
+    "precio_actual": 391.17,
     "recomendada": false
   },
   "LGND": {
@@ -2615,7 +2705,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 308.79,
+    "precio_actual": 305.41,
     "recomendada": false
   },
   "LH": {
@@ -2624,7 +2714,25 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 370.48,
+    "precio_actual": 381.83,
+    "recomendada": false
+  },
+  "LHX": {
+    "nombre": "LHX",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 270.15,
+    "recomendada": false
+  },
+  "LIBD": {
+    "nombre": "LIBD",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 257.2,
     "recomendada": false
   },
   "LII": {
@@ -2633,7 +2741,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 352.02,
+    "precio_actual": 368.14,
     "recomendada": false
   },
   "LIN": {
@@ -2642,7 +2750,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 526.06,
+    "precio_actual": 528.92,
     "recomendada": false
   },
   "LINK-USD": {
@@ -2651,7 +2759,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 8.87,
+    "precio_actual": 7.26,
     "recomendada": true
   },
   "LIT": {
@@ -2660,7 +2768,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 58.76,
+    "precio_actual": 55.74,
     "recomendada": true
   },
   "LITE": {
@@ -2669,7 +2777,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 596.62,
+    "precio_actual": 577.87,
     "recomendada": false
   },
   "LIVEPOLC-1.MX": {
@@ -2678,7 +2786,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 104.58,
+    "precio_actual": 101.54,
     "recomendada": false
   },
   "LLY": {
@@ -2687,7 +2795,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 1443.5,
+    "precio_actual": 1424.07,
     "recomendada": false
   },
   "LMT": {
@@ -2696,7 +2804,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 596.04,
+    "precio_actual": 627.11,
     "recomendada": false
   },
   "LNG": {
@@ -2705,7 +2813,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 308.75,
+    "precio_actual": 324.61,
     "recomendada": false
   },
   "LPLA": {
@@ -2714,7 +2822,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 292.46,
+    "precio_actual": 272.11,
     "recomendada": false
   },
   "LPT-USD": {
@@ -2723,7 +2831,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 1.08,
+    "precio_actual": 0.82,
     "recomendada": false
   },
   "LQD": {
@@ -2732,7 +2840,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 102.81,
+    "precio_actual": 103.24,
     "recomendada": true
   },
   "LRC-USD": {
@@ -2750,116 +2858,8 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 44.39,
+    "precio_actual": 32.2,
     "recomendada": false
-  },
-  "LUSD-USD": {
-    "nombre": "LUSD",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 1.0,
-    "recomendada": false
-  },
-  "MA": {
-    "nombre": "MA",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 661.19,
-    "recomendada": true
-  },
-  "MANA-USD": {
-    "nombre": "MANA",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 0.06,
-    "recomendada": false
-  },
-  "MAR": {
-    "nombre": "MAR",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 423.16,
-    "recomendada": false
-  },
-  "MBOX-USD": {
-    "nombre": "MBOX",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 0.0,
-    "recomendada": false
-  },
-  "MCD": {
-    "nombre": "MCD",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 271.97,
-    "recomendada": false
-  },
-  "MCHI": {
-    "nombre": "MCHI",
-    "sector": "ETF / Índice",
-    "industria": "ETF / Índice",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 49.57,
-    "recomendada": true
-  },
-  "MCK": {
-    "nombre": "MCK",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 1102.81,
-    "recomendada": false
-  },
-  "MCO": {
-    "nombre": "MCO",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 508.2,
-    "recomendada": false
-  },
-  "MDB": {
-    "nombre": "MDB",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 334.2,
-    "recomendada": false
-  },
-  "MDGL": {
-    "nombre": "MDGL",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 427.39,
-    "recomendada": false
-  },
-  "MDY": {
-    "nombre": "MDY",
-    "sector": "ETF / Índice",
-    "industria": "ETF / Índice",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 672.7,
-    "recomendada": true
   },
   "MEDICAB.MX": {
     "nombre": "MEDICAB.MX",
@@ -2867,7 +2867,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 54.0,
+    "precio_actual": 51.98,
     "recomendada": false
   },
   "MEDP": {
@@ -2876,25 +2876,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 653.94,
-    "recomendada": false
-  },
-  "MEGACPO.MX": {
-    "nombre": "MEGACPO.MX",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "Mexico",
-    "moneda": "MXN",
-    "precio_actual": 58.77,
-    "recomendada": true
-  },
-  "MELI": {
-    "nombre": "MELI",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 1491.49,
+    "precio_actual": 638.37,
     "recomendada": false
   },
   "MEME-USD": {
@@ -2912,7 +2894,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 641.69,
+    "precio_actual": 625.7,
     "recomendada": true
   },
   "MEXTRAC.MX": {
@@ -2921,17 +2903,8 @@
     "industria": "ETF / Índice",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 73.17,
+    "precio_actual": 74.42,
     "recomendada": true
-  },
-  "MFRISCOA-1.MX": {
-    "nombre": "MFRISCOA-1.MX",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "Mexico",
-    "moneda": "MXN",
-    "precio_actual": 18.27,
-    "recomendada": false
   },
   "MINA-USD": {
     "nombre": "MINA",
@@ -2942,58 +2915,13 @@
     "precio_actual": 0.04,
     "recomendada": false
   },
-  "MINSAB.MX": {
-    "nombre": "MINSAB.MX",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "Mexico",
-    "moneda": "MXN",
-    "precio_actual": 9.7,
-    "recomendada": false
-  },
-  "MKL": {
-    "nombre": "MKL",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 1977.29,
-    "recomendada": false
-  },
   "MKR-USD": {
     "nombre": "MKR",
     "sector": "Criptomoneda",
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 1193.2,
-    "recomendada": false
-  },
-  "MLM": {
-    "nombre": "MLM",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 513.61,
-    "recomendada": false
-  },
-  "MLN-USD": {
-    "nombre": "MLN",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 1.12,
-    "recomendada": false
-  },
-  "MNT27075-USD": {
-    "nombre": "MNT27075",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 0.37,
+    "precio_actual": 983.62,
     "recomendada": false
   },
   "MOG-A": {
@@ -3002,16 +2930,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 339.51,
-    "recomendada": false
-  },
-  "MOVR-USD": {
-    "nombre": "MOVR",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 0.87,
+    "precio_actual": 343.91,
     "recomendada": false
   },
   "MPC": {
@@ -3020,16 +2939,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 414.65,
-    "recomendada": false
-  },
-  "MPWR": {
-    "nombre": "MPWR",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 1390.54,
+    "precio_actual": 376.21,
     "recomendada": false
   },
   "MRK": {
@@ -3038,17 +2948,8 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 147.76,
+    "precio_actual": 144.56,
     "recomendada": true
-  },
-  "MSCI": {
-    "nombre": "MSCI",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 658.17,
-    "recomendada": false
   },
   "MSFT": {
     "nombre": "MSFT",
@@ -3056,26 +2957,8 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 523.88,
+    "precio_actual": 450.0,
     "recomendada": true
-  },
-  "MSGK": {
-    "nombre": "MSGK",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 314.46,
-    "recomendada": false
-  },
-  "MSI": {
-    "nombre": "MSI",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 531.2,
-    "recomendada": false
   },
   "MTD": {
     "nombre": "MTD",
@@ -3083,7 +2966,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 1738.91,
+    "precio_actual": 1711.17,
     "recomendada": false
   },
   "MTL-USD": {
@@ -3092,7 +2975,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.22,
+    "precio_actual": 0.16,
     "recomendada": false
   },
   "MU": {
@@ -3101,7 +2984,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 778.31,
+    "precio_actual": 727.08,
     "recomendada": false
   },
   "MUB": {
@@ -3110,7 +2993,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 103.58,
+    "precio_actual": 103.55,
     "recomendada": true
   },
   "MUSA": {
@@ -3119,7 +3002,16 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 543.88,
+    "precio_actual": 506.16,
+    "recomendada": false
+  },
+  "MYRG": {
+    "nombre": "MYRG",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 294.12,
     "recomendada": false
   },
   "NAFTRAC.MX": {
@@ -3128,7 +3020,7 @@
     "industria": "ETF / Índice",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 71.03,
+    "precio_actual": 71.17,
     "recomendada": true
   },
   "NDSN": {
@@ -3137,25 +3029,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 324.74,
-    "recomendada": false
-  },
-  "NEMAKA.MX": {
-    "nombre": "NEMAKA.MX",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "Mexico",
-    "moneda": "MXN",
-    "precio_actual": 3.17,
-    "recomendada": false
-  },
-  "NET": {
-    "nombre": "NET",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 305.81,
+    "precio_actual": 336.23,
     "recomendada": false
   },
   "NEU": {
@@ -3164,25 +3038,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 709.19,
-    "recomendada": false
-  },
-  "NFLX": {
-    "nombre": "NFLX",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 62.15,
-    "recomendada": true
-  },
-  "NKE": {
-    "nombre": "NKE",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 37.99,
+    "precio_actual": 707.87,
     "recomendada": false
   },
   "NOC": {
@@ -3191,7 +3047,16 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 550.43,
+    "precio_actual": 586.8,
+    "recomendada": false
+  },
+  "NPO": {
+    "nombre": "NPO",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 274.1,
     "recomendada": false
   },
   "NSC": {
@@ -3200,7 +3065,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 327.88,
+    "precio_actual": 338.91,
     "recomendada": false
   },
   "NTRA": {
@@ -3209,7 +3074,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 319.09,
+    "precio_actual": 306.53,
     "recomendada": false
   },
   "NU-USD": {
@@ -3221,13 +3086,22 @@
     "precio_actual": 0.01,
     "recomendada": false
   },
+  "NUE": {
+    "nombre": "NUE",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 274.16,
+    "recomendada": false
+  },
   "NVDA": {
     "nombre": "NVDA",
     "sector": "Desconocido",
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 162.85,
+    "precio_actual": 138.81,
     "recomendada": true
   },
   "NVMI": {
@@ -3236,7 +3110,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 317.86,
+    "precio_actual": 326.21,
     "recomendada": false
   },
   "NVR": {
@@ -3245,7 +3119,16 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 5853.92,
+    "precio_actual": 5667.34,
+    "recomendada": false
+  },
+  "NXPI": {
+    "nombre": "NXPI",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 268.6,
     "recomendada": false
   },
   "OCEAN-USD": {
@@ -3254,7 +3137,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.11,
+    "precio_actual": 0.09,
     "recomendada": false
   },
   "OEF": {
@@ -3263,7 +3146,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 371.61,
+    "precio_actual": 354.72,
     "recomendada": false
   },
   "OGN-USD": {
@@ -3272,7 +3155,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.02,
+    "precio_actual": 0.01,
     "recomendada": false
   },
   "OIH": {
@@ -3281,7 +3164,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 375.55,
+    "precio_actual": 360.64,
     "recomendada": false
   },
   "OMAB.MX": {
@@ -3290,7 +3173,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 252.74,
+    "precio_actual": 262.69,
     "recomendada": true
   },
   "OMG-USD": {
@@ -3299,7 +3182,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.04,
+    "precio_actual": 0.03,
     "recomendada": false
   },
   "ONC": {
@@ -3308,7 +3191,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 416.54,
+    "precio_actual": 451.11,
     "recomendada": false
   },
   "ONDO-USD": {
@@ -3317,16 +3200,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.3,
-    "recomendada": false
-  },
-  "ONT-USD": {
-    "nombre": "ONT",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 0.04,
+    "precio_actual": 0.22,
     "recomendada": false
   },
   "OP-USD": {
@@ -3335,7 +3209,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.08,
+    "precio_actual": 0.06,
     "recomendada": false
   },
   "ORBIA.MX": {
@@ -3344,7 +3218,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 22.1,
+    "precio_actual": 21.33,
     "recomendada": true
   },
   "ORCL": {
@@ -3353,7 +3227,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 125.35,
+    "precio_actual": 97.52,
     "recomendada": true
   },
   "OXT-USD": {
@@ -3371,7 +3245,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 18.13,
+    "precio_actual": 17.52,
     "recomendada": true
   },
   "PANW": {
@@ -3380,7 +3254,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 322.24,
+    "precio_actual": 466.61,
     "recomendada": false
   },
   "PE&OLES.MX": {
@@ -3389,7 +3263,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 758.73,
+    "precio_actual": 703.98,
     "recomendada": false
   },
   "PEN": {
@@ -3398,7 +3272,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 320.91,
+    "precio_actual": 323.7,
     "recomendada": false
   },
   "PENDLE-USD": {
@@ -3407,7 +3281,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 1.37,
+    "precio_actual": 0.92,
     "recomendada": false
   },
   "PEP": {
@@ -3416,7 +3290,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 145.44,
+    "precio_actual": 138.17,
     "recomendada": true
   },
   "PEPE24478-USD": {
@@ -3443,7 +3317,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 28.89,
+    "precio_actual": 28.86,
     "recomendada": false
   },
   "PG": {
@@ -3452,17 +3326,44 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 169.8,
+    "precio_actual": 175.88,
     "recomendada": true
   },
-  "PINFRA.MX": {
-    "nombre": "PINFRA.MX",
+  "POCHTECB.MX": {
+    "nombre": "POCHTECB.MX",
     "sector": "Desconocido",
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 310.06,
-    "recomendada": true
+    "precio_actual": 6.9,
+    "recomendada": false
+  },
+  "POND-USD": {
+    "nombre": "POND",
+    "sector": "Criptomoneda",
+    "industria": "Criptomoneda",
+    "pais": "Global",
+    "moneda": "USD",
+    "precio_actual": 0.0,
+    "recomendada": false
+  },
+  "POSADASA.MX": {
+    "nombre": "POSADASA.MX",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "Mexico",
+    "moneda": "MXN",
+    "precio_actual": 26.0,
+    "recomendada": false
+  },
+  "PTL": {
+    "nombre": "PTL",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 267.88,
+    "recomendada": false
   },
   "PV.MX": {
     "nombre": "PV.MX",
@@ -3470,7 +3371,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 8.25,
+    "precio_actual": 8.0,
     "recomendada": false
   },
   "PWR": {
@@ -3479,7 +3380,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 602.01,
+    "precio_actual": 654.85,
     "recomendada": false
   },
   "PYPL": {
@@ -3488,7 +3389,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 59.28,
+    "precio_actual": 57.51,
     "recomendada": false
   },
   "PYR-USD": {
@@ -3506,7 +3407,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.05,
+    "precio_actual": 0.04,
     "recomendada": false
   },
   "Q.MX": {
@@ -3515,7 +3416,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 195.22,
+    "precio_actual": 201.0,
     "recomendada": false
   },
   "QCOM": {
@@ -3524,26 +3425,35 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 172.47,
+    "precio_actual": 161.97,
     "recomendada": false
   },
-  "QNT-USD": {
-    "nombre": "QNT",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 143.23,
-    "recomendada": false
-  },
-  "QQQ": {
-    "nombre": "QQQ",
-    "sector": "ETF / Índice",
-    "industria": "ETF / Índice",
+  "QQQM": {
+    "nombre": "QQQM",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 679.89,
-    "recomendada": true
+    "precio_actual": 269.52,
+    "recomendada": false
+  },
+  "RBC": {
+    "nombre": "RBC",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 514.14,
+    "recomendada": false
+  },
+  "RCL": {
+    "nombre": "RCL",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 329.62,
+    "recomendada": false
   },
   "REGN": {
     "nombre": "REGN",
@@ -3551,34 +3461,25 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 955.47,
+    "precio_actual": 1018.84,
     "recomendada": false
   },
-  "REN-USD": {
-    "nombre": "REN",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
+  "RGA": {
+    "nombre": "RGA",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 0.0,
+    "precio_actual": 270.48,
     "recomendada": false
   },
-  "REP-USD": {
-    "nombre": "REP",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
+  "RGLD": {
+    "nombre": "RGLD",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 0.22,
-    "recomendada": false
-  },
-  "REQ-USD": {
-    "nombre": "REQ",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 0.04,
+    "precio_actual": 267.42,
     "recomendada": false
   },
   "RL": {
@@ -3587,7 +3488,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 386.3,
+    "precio_actual": 399.97,
     "recomendada": false
   },
   "RLC-USD": {
@@ -3596,26 +3497,71 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.33,
+    "precio_actual": 0.24,
     "recomendada": false
   },
-  "RUNE-USD": {
-    "nombre": "RUNE",
+  "RS": {
+    "nombre": "RS",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 429.8,
+    "recomendada": false
+  },
+  "SAIA": {
+    "nombre": "SAIA",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 336.44,
+    "recomendada": false
+  },
+  "SAND-USD": {
+    "nombre": "SAND",
     "sector": "Criptomoneda",
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.51,
+    "precio_actual": 0.03,
     "recomendada": false
   },
-  "SCHF": {
-    "nombre": "SCHF",
+  "SC-USD": {
+    "nombre": "SC",
+    "sector": "Criptomoneda",
+    "industria": "Criptomoneda",
+    "pais": "Global",
+    "moneda": "USD",
+    "precio_actual": 0.0,
+    "recomendada": false
+  },
+  "SCHB": {
+    "nombre": "SCHB",
     "sector": "ETF / Índice",
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 26.95,
+    "precio_actual": 28.13,
     "recomendada": true
+  },
+  "SCHD": {
+    "nombre": "SCHD",
+    "sector": "ETF / Índice",
+    "industria": "ETF / Índice",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 35.71,
+    "recomendada": true
+  },
+  "SEB": {
+    "nombre": "SEB",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 3594.34,
+    "recomendada": false
   },
   "SHIB-USD": {
     "nombre": "Shiba Inu",
@@ -3626,13 +3572,22 @@
     "precio_actual": 0.0,
     "recomendada": false
   },
+  "SHW": {
+    "nombre": "SHW",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 362.5,
+    "recomendada": false
+  },
   "SHY": {
     "nombre": "SHY",
     "sector": "ETF / Índice",
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 81.17,
+    "precio_actual": 81.24,
     "recomendada": true
   },
   "SIMECB.MX": {
@@ -3641,61 +3596,25 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 160.0,
+    "precio_actual": 154.0,
     "recomendada": false
   },
-  "SITM": {
-    "nombre": "SITM",
+  "SN": {
+    "nombre": "SN",
     "sector": "Desconocido",
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 444.54,
+    "precio_actual": 262.71,
     "recomendada": false
   },
-  "SKL-USD": {
-    "nombre": "SKL",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 0.0,
-    "recomendada": false
-  },
-  "SLV": {
-    "nombre": "SLV",
-    "sector": "ETF / Índice",
-    "industria": "ETF / Índice",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 44.13,
-    "recomendada": true
-  },
-  "SMH": {
-    "nombre": "SMH",
-    "sector": "ETF / Índice",
-    "industria": "ETF / Índice",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 486.75,
-    "recomendada": true
-  },
-  "SNA": {
-    "nombre": "SNA",
+  "SNOW": {
+    "nombre": "SNOW",
     "sector": "Desconocido",
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 368.62,
-    "recomendada": false
-  },
-  "SNDK": {
-    "nombre": "SNDK",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 885.01,
+    "precio_actual": 293.19,
     "recomendada": false
   },
   "SNPS": {
@@ -3704,7 +3623,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 455.2,
+    "precio_actual": 406.45,
     "recomendada": false
   },
   "SNX-USD": {
@@ -3713,7 +3632,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.14,
+    "precio_actual": 0.11,
     "recomendada": false
   },
   "SOL-USD": {
@@ -3722,7 +3641,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 70.18,
+    "precio_actual": 56.54,
     "recomendada": true
   },
   "SORIANAB.MX": {
@@ -3731,7 +3650,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 29.0,
+    "precio_actual": 31.75,
     "recomendada": false
   },
   "SOXX": {
@@ -3740,7 +3659,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 149.3,
+    "precio_actual": 137.6,
     "recomendada": true
   },
   "SPGI": {
@@ -3749,7 +3668,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 473.59,
+    "precio_actual": 469.16,
     "recomendada": false
   },
   "SPORTS.MX": {
@@ -3758,7 +3677,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 8.25,
+    "precio_actual": 8.2,
     "recomendada": false
   },
   "SPOT": {
@@ -3767,7 +3686,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 612.63,
+    "precio_actual": 630.52,
     "recomendada": false
   },
   "SPY": {
@@ -3776,34 +3695,16 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 754.37,
+    "precio_actual": 728.08,
     "recomendada": true
   },
-  "STORAGE18.MX": {
-    "nombre": "STORAGE18.MX",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "Mexico",
-    "moneda": "MXN",
-    "precio_actual": 24.3,
-    "recomendada": false
-  },
-  "STX4847-USD": {
-    "nombre": "STX4847",
+  "STRK22691-USD": {
+    "nombre": "STRK22691",
     "sector": "Criptomoneda",
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.26,
-    "recomendada": false
-  },
-  "SUI20947-USD": {
-    "nombre": "SUI20947",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 0.7,
+    "precio_actual": 0.06,
     "recomendada": false
   },
   "SXP-USD": {
@@ -3815,14 +3716,41 @@
     "precio_actual": 0.0,
     "recomendada": false
   },
+  "SYK": {
+    "nombre": "SYK",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 316.29,
+    "recomendada": false
+  },
+  "T": {
+    "nombre": "T",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 22.9,
+    "recomendada": false
+  },
   "TAN": {
     "nombre": "TAN",
     "sector": "ETF / Índice",
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 41.65,
+    "precio_actual": 38.32,
     "recomendada": true
+  },
+  "TAO22974-USD": {
+    "nombre": "TAO22974",
+    "sector": "Criptomoneda",
+    "industria": "Criptomoneda",
+    "pais": "Global",
+    "moneda": "USD",
+    "precio_actual": 143.94,
+    "recomendada": false
   },
   "TDG": {
     "nombre": "TDG",
@@ -3830,70 +3758,16 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 1217.28,
+    "precio_actual": 1216.82,
     "recomendada": false
   },
-  "TFUEL-USD": {
-    "nombre": "TFUEL",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 0.01,
-    "recomendada": false
-  },
-  "THETA-USD": {
-    "nombre": "THETA",
-    "sector": "Criptomoneda",
-    "industria": "Criptomoneda",
-    "pais": "Global",
-    "moneda": "USD",
-    "precio_actual": 0.13,
-    "recomendada": false
-  },
-  "TIP": {
-    "nombre": "TIP",
-    "sector": "ETF / Índice",
-    "industria": "ETF / Índice",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 104.61,
-    "recomendada": true
-  },
-  "TLEVISACPO.MX": {
-    "nombre": "TLEVISACPO.MX",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "Mexico",
-    "moneda": "MXN",
-    "precio_actual": 8.24,
-    "recomendada": false
-  },
-  "TLN": {
-    "nombre": "TLN",
+  "TDY": {
+    "nombre": "TDY",
     "sector": "Desconocido",
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 376.01,
-    "recomendada": false
-  },
-  "TLT": {
-    "nombre": "TLT",
-    "sector": "ETF / Índice",
-    "industria": "ETF / Índice",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 79.38,
-    "recomendada": true
-  },
-  "TMMA.MX": {
-    "nombre": "TMMA.MX",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "Mexico",
-    "moneda": "MXN",
-    "precio_actual": 11.89,
+    "precio_actual": 673.8,
     "recomendada": false
   },
   "TPL": {
@@ -3902,7 +3776,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 291.91,
+    "precio_actual": 279.7,
     "recomendada": false
   },
   "TRB-USD": {
@@ -3911,7 +3785,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 12.8,
+    "precio_actual": 10.79,
     "recomendada": false
   },
   "TRGP": {
@@ -3920,7 +3794,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 297.33,
+    "precio_actual": 312.09,
     "recomendada": false
   },
   "TRV": {
@@ -3929,7 +3803,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 403.23,
+    "precio_actual": 407.72,
     "recomendada": false
   },
   "TRX-USD": {
@@ -3938,7 +3812,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.31,
+    "precio_actual": 0.25,
     "recomendada": false
   },
   "TSLA": {
@@ -3947,7 +3821,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 390.22,
+    "precio_actual": 410.65,
     "recomendada": true
   },
   "TSM": {
@@ -3956,56 +3830,11 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 398.73,
+    "precio_actual": 358.41,
     "recomendada": false
   },
-  "TT": {
-    "nombre": "TT",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 417.99,
-    "recomendada": false
-  },
-  "TXN": {
-    "nombre": "TXN",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 303.6,
-    "recomendada": false
-  },
-  "UFPT": {
-    "nombre": "UFPT",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 305.06,
-    "recomendada": false
-  },
-  "ULTA": {
-    "nombre": "ULTA",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 660.66,
-    "recomendada": false
-  },
-  "URA": {
-    "nombre": "URA",
-    "sector": "ETF / Índice",
-    "industria": "ETF / Índice",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 31.84,
-    "recomendada": true
-  },
-  "USDT-USD": {
-    "nombre": "Tether",
+  "USDC-USD": {
+    "nombre": "USD Coin",
     "sector": "Criptomoneda",
     "industria": "Criptomoneda",
     "pais": "Global",
@@ -4013,32 +3842,32 @@
     "precio_actual": 1.0,
     "recomendada": false
   },
-  "UTHR": {
-    "nombre": "UTHR",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
+  "VAW": {
+    "nombre": "VAW",
+    "sector": "ETF / Índice",
+    "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 591.17,
-    "recomendada": false
-  },
-  "V": {
-    "nombre": "V",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
-    "pais": "United States",
-    "moneda": "USD",
-    "precio_actual": 425.76,
+    "precio_actual": 229.86,
     "recomendada": true
   },
-  "VBK": {
-    "nombre": "VBK",
-    "sector": "Desconocido",
-    "industria": "Desconocido",
+  "VCR": {
+    "nombre": "VCR",
+    "sector": "ETF / Índice",
+    "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 327.49,
-    "recomendada": false
+    "precio_actual": 398.08,
+    "recomendada": true
+  },
+  "VDC": {
+    "nombre": "VDC",
+    "sector": "ETF / Índice",
+    "industria": "ETF / Índice",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 252.41,
+    "recomendada": true
   },
   "VEEV": {
     "nombre": "VEEV",
@@ -4046,7 +3875,133 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 301.53,
+    "precio_actual": 274.73,
+    "recomendada": false
+  },
+  "VESTA.MX": {
+    "nombre": "VESTA.MX",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "Mexico",
+    "moneda": "MXN",
+    "precio_actual": 70.07,
+    "recomendada": false
+  },
+  "VET-USD": {
+    "nombre": "VET",
+    "sector": "Criptomoneda",
+    "industria": "Criptomoneda",
+    "pais": "Global",
+    "moneda": "USD",
+    "precio_actual": 0.0,
+    "recomendada": false
+  },
+  "VEU": {
+    "nombre": "VEU",
+    "sector": "ETF / Índice",
+    "industria": "ETF / Índice",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 78.85,
+    "recomendada": true
+  },
+  "VFH": {
+    "nombre": "VFH",
+    "sector": "ETF / Índice",
+    "industria": "ETF / Índice",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 136.12,
+    "recomendada": true
+  },
+  "VGT": {
+    "nombre": "VGT",
+    "sector": "ETF / Índice",
+    "industria": "ETF / Índice",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 105.3,
+    "recomendada": true
+  },
+  "VIS": {
+    "nombre": "VIS",
+    "sector": "ETF / Índice",
+    "industria": "ETF / Índice",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 327.76,
+    "recomendada": true
+  },
+  "VLO": {
+    "nombre": "VLO",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 356.38,
+    "recomendada": false
+  },
+  "VMI": {
+    "nombre": "VMI",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 432.22,
+    "recomendada": false
+  },
+  "VOLARA.MX": {
+    "nombre": "VOLARA.MX",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "Mexico",
+    "moneda": "MXN",
+    "precio_actual": 15.7,
+    "recomendada": false
+  },
+  "VONE": {
+    "nombre": "VONE",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 330.5,
+    "recomendada": false
+  },
+  "VOO": {
+    "nombre": "VOO",
+    "sector": "ETF / Índice",
+    "industria": "ETF / Índice",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 669.37,
+    "recomendada": true
+  },
+  "VOT": {
+    "nombre": "VOT",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 290.61,
+    "recomendada": false
+  },
+  "VOX": {
+    "nombre": "VOX",
+    "sector": "ETF / Índice",
+    "industria": "ETF / Índice",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 182.35,
+    "recomendada": true
+  },
+  "VOXEL-USD": {
+    "nombre": "VOXEL",
+    "sector": "Criptomoneda",
+    "industria": "Criptomoneda",
+    "pais": "Global",
+    "moneda": "USD",
+    "precio_actual": 0.0,
     "recomendada": false
   },
   "VPU": {
@@ -4055,7 +4010,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 190.34,
+    "precio_actual": 191.56,
     "recomendada": true
   },
   "VRSN": {
@@ -4064,7 +4019,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 313.02,
+    "precio_actual": 337.42,
     "recomendada": false
   },
   "VRTX": {
@@ -4073,7 +4028,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 538.6,
+    "precio_actual": 547.34,
     "recomendada": false
   },
   "VTHO-USD": {
@@ -4091,7 +4046,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 332.33,
+    "precio_actual": 322.24,
     "recomendada": false
   },
   "VTI": {
@@ -4100,7 +4055,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 371.11,
+    "precio_actual": 359.9,
     "recomendada": true
   },
   "VTV": {
@@ -4109,8 +4064,17 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 229.51,
+    "precio_actual": 225.45,
     "recomendada": true
+  },
+  "VTWG": {
+    "nombre": "VTWG",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 258.75,
+    "recomendada": false
   },
   "VUG": {
     "nombre": "VUG",
@@ -4118,7 +4082,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 84.23,
+    "precio_actual": 80.46,
     "recomendada": true
   },
   "VV": {
@@ -4127,7 +4091,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 347.59,
+    "precio_actual": 335.82,
     "recomendada": false
   },
   "VWO": {
@@ -4136,7 +4100,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 56.38,
+    "precio_actual": 54.24,
     "recomendada": true
   },
   "VZ": {
@@ -4145,7 +4109,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 46.36,
+    "precio_actual": 48.45,
     "recomendada": false
   },
   "W-USD": {
@@ -4163,7 +4127,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 297.96,
+    "precio_actual": 298.66,
     "recomendada": false
   },
   "WALMEX.MX": {
@@ -4172,7 +4136,7 @@
     "industria": "Desconocido",
     "pais": "Mexico",
     "moneda": "MXN",
-    "precio_actual": 54.67,
+    "precio_actual": 53.42,
     "recomendada": true
   },
   "WAT": {
@@ -4181,7 +4145,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 460.25,
+    "precio_actual": 486.44,
     "recomendada": false
   },
   "WAVES-USD": {
@@ -4190,7 +4154,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.16,
+    "precio_actual": 0.12,
     "recomendada": false
   },
   "WAXP-USD": {
@@ -4208,7 +4172,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 64004.37,
+    "precio_actual": 42928.07,
     "recomendada": false
   },
   "WCC": {
@@ -4217,7 +4181,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 321.79,
+    "precio_actual": 323.06,
     "recomendada": false
   },
   "WDC": {
@@ -4226,7 +4190,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 295.65,
+    "precio_actual": 315.64,
     "recomendada": false
   },
   "WIF-USD": {
@@ -4235,7 +4199,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.13,
+    "precio_actual": 0.12,
     "recomendada": false
   },
   "WIN-USD": {
@@ -4253,7 +4217,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.26,
+    "precio_actual": 0.19,
     "recomendada": false
   },
   "WMT": {
@@ -4262,7 +4226,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 128.09,
+    "precio_actual": 126.76,
     "recomendada": true
   },
   "WRX-USD": {
@@ -4271,7 +4235,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.02,
+    "precio_actual": 0.01,
     "recomendada": false
   },
   "WSO": {
@@ -4280,7 +4244,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 308.46,
+    "precio_actual": 314.52,
     "recomendada": false
   },
   "WST": {
@@ -4289,7 +4253,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 416.42,
+    "precio_actual": 366.83,
     "recomendada": false
   },
   "WTM": {
@@ -4298,7 +4262,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 2254.95,
+    "precio_actual": 2103.34,
     "recomendada": false
   },
   "WTS": {
@@ -4307,7 +4271,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 360.39,
+    "precio_actual": 373.55,
     "recomendada": false
   },
   "WTW": {
@@ -4316,7 +4280,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 335.34,
+    "precio_actual": 355.61,
     "recomendada": false
   },
   "WWD": {
@@ -4325,7 +4289,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 329.86,
+    "precio_actual": 365.82,
     "recomendada": false
   },
   "XLB": {
@@ -4334,7 +4298,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 52.23,
+    "precio_actual": 52.59,
     "recomendada": true
   },
   "XLC": {
@@ -4343,7 +4307,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 108.69,
+    "precio_actual": 108.03,
     "recomendada": true
   },
   "XLE": {
@@ -4352,7 +4316,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 64.96,
+    "precio_actual": 62.91,
     "recomendada": true
   },
   "XLF": {
@@ -4361,7 +4325,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 58.68,
+    "precio_actual": 56.45,
     "recomendada": true
   },
   "XLI": {
@@ -4370,7 +4334,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 168.78,
+    "precio_actual": 170.65,
     "recomendada": true
   },
   "XLK": {
@@ -4379,7 +4343,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 170.28,
+    "precio_actual": 160.81,
     "recomendada": true
   },
   "XLM-USD": {
@@ -4388,7 +4352,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.14,
+    "precio_actual": 0.12,
     "recomendada": false
   },
   "XLP": {
@@ -4397,7 +4361,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 92.35,
+    "precio_actual": 92.62,
     "recomendada": true
   },
   "XLRE": {
@@ -4406,7 +4370,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 44.37,
+    "precio_actual": 44.36,
     "recomendada": true
   },
   "XLU": {
@@ -4415,7 +4379,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 44.04,
+    "precio_actual": 44.41,
     "recomendada": true
   },
   "XLV": {
@@ -4424,7 +4388,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 188.85,
+    "precio_actual": 185.38,
     "recomendada": true
   },
   "XLY": {
@@ -4433,7 +4397,7 @@
     "industria": "ETF / Índice",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 119.98,
+    "precio_actual": 119.95,
     "recomendada": true
   },
   "XNTK": {
@@ -4442,7 +4406,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 324.18,
+    "precio_actual": 306.81,
     "recomendada": false
   },
   "XOM": {
@@ -4451,7 +4415,7 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 170.59,
+    "precio_actual": 162.3,
     "recomendada": true
   },
   "XRP-USD": {
@@ -4460,7 +4424,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 0.91,
+    "precio_actual": 0.74,
     "recomendada": true
   },
   "XSD": {
@@ -4469,7 +4433,16 @@
     "industria": "Desconocido",
     "pais": "United States",
     "moneda": "USD",
-    "precio_actual": 441.38,
+    "precio_actual": 416.09,
+    "recomendada": false
+  },
+  "XTZ-USD": {
+    "nombre": "XTZ",
+    "sector": "Criptomoneda",
+    "industria": "Criptomoneda",
+    "pais": "Global",
+    "moneda": "USD",
+    "precio_actual": 0.18,
     "recomendada": false
   },
   "YFI-USD": {
@@ -4478,7 +4451,16 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 1648.86,
+    "precio_actual": 1299.63,
+    "recomendada": false
+  },
+  "ZBRA": {
+    "nombre": "ZBRA",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 332.15,
     "recomendada": false
   },
   "ZEC-USD": {
@@ -4487,7 +4469,7 @@
     "industria": "Criptomoneda",
     "pais": "Global",
     "moneda": "USD",
-    "precio_actual": 863.07,
+    "precio_actual": 826.88,
     "recomendada": false
   },
   "ZIL-USD": {
@@ -4497,6 +4479,24 @@
     "pais": "Global",
     "moneda": "USD",
     "precio_actual": 0.0,
+    "recomendada": false
+  },
+  "ZRX-USD": {
+    "nombre": "ZRX",
+    "sector": "Criptomoneda",
+    "industria": "Criptomoneda",
+    "pais": "Global",
+    "moneda": "USD",
+    "precio_actual": 0.06,
+    "recomendada": false
+  },
+  "ZS": {
+    "nombre": "ZS",
+    "sector": "Desconocido",
+    "industria": "Desconocido",
+    "pais": "United States",
+    "moneda": "USD",
+    "precio_actual": 296.94,
     "recomendada": false
   }
 }
